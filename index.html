@@ -1,23 +1,783 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2027년 대비 운전병보험할인 완벽 가이드: 가입경력 인정·세부 트림·실전 절감 시뮬레이션</title>
+  <meta name="description" content="2027년 책임개시 계약 대비 운전병보험할인 핵심 기준 정리. 병무청 전산 연계·교육훈련기간 제외·종피보험자 합산·공동명의·트림별 차량모델등급·자차 자기부담금(20~50만원) 분기점 및 실전 시뮬레이션 3건을 확인하세요.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="2027년 대비 운전병보험할인 완벽 가이드: 가입경력 인정·세부 트림·실전 절감 시뮬레이션">
+  <meta property="og:description" content="군 운전병 경력 최대 28.9% 요율 인하 원리부터 부모 차량 종피보험자 무사고 연계, 세부 트림별 자차 산정, 대물 2억 vs 10억, 자기부담금 200만원 할증 분기점까지 총정리했습니다.">
+  <meta property="article:published_time" content="2026-12-20T09:00:00+09:00">
+  <meta property="article:modified_time" content="2026-12-20T09:00:00+09:00">
+<meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #0f4c81;
+      --primary-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+      line-height: 1.72;
+      color: var(--text);
+      background-color: var(--bg);
+      word-break: keep-all;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 18px 64px;
+    }
+    header.page-header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--accent-border);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: clamp(1.55rem, 3.2vw, 2.05rem);
+      line-height: 1.32;
+      margin: 0 0 12px;
+      color: #0b1324;
+    }
+    .meta-row {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .summary-box {
+      background: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+      padding: 16px 18px;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.98rem;
+    }
+    .summary-box strong { color: var(--primary); }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin-bottom: 28px;
+    }
+    nav.toc h2 {
+      font-size: 1.05rem;
+      margin: 0 0 10px;
+      border: none;
+      padding: 0;
+    }
+    nav.toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 6px 18px;
+      font-size: 0.93rem;
+    }
+    nav.toc a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    nav.toc a:hover { text-decoration: underline; }
+    article section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px 24px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      font-size: 1.35rem;
+      line-height: 1.38;
+      margin: 0 0 12px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
+      color: #0b1324;
+    }
+    h3 {
+      font-size: 1.12rem;
+      line-height: 1.42;
+      margin: 24px 0 8px;
+      color: var(--primary);
+    }
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .direct-answer {
+      font-weight: 500;
+      color: #1e293b;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 15px;
+      margin-bottom: 14px;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 14px 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      font-size: 0.92rem;
+    }
+    th, td {
+      padding: 11px 13px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    dl {
+      margin: 12px 0 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      background: #fcfcfd;
+    }
+    dt {
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 10px;
+    }
+    dt:first-child { margin-top: 0; }
+    dd {
+      margin: 4px 0 0 0;
+      color: #334155;
+      font-size: 0.95rem;
+    }
+    .notice-box {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 8px;
+      padding: 13px 16px;
+      font-size: 0.93rem;
+      margin: 14px 0;
+    }
+    .sim-card {
+      border: 1px solid var(--accent-border);
+      border-radius: 10px;
+      padding: 18px;
+      margin-top: 18px;
+      background: #fafcff;
+    }
+    .sim-card h3 { margin-top: 0; }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .faq-item h3 { margin-top: 4px; }
+    footer.page-footer {
+      margin-top: 32px;
+      padding: 22px 24px;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    @media (max-width: 640px) {
+      .container { padding: 14px 12px 44px; }
+      header.page-header, article section { padding: 18px 16px; }
+      nav.toc ol { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "#webpage",
+        "name": "2027년 대비 운전병보험할인 완벽 가이드: 가입경력 인정·세부 트림·실전 절감 시뮬레이션",
+        "description": "군 운전병 복무 경력을 활용한 자동차보험 가입경력요율 인하 원리, 교육훈련기간 제외 기준, 종피보험자 합산, 공동명의 실무, 트림별 차량모델등급 및 자차 자기부담금 분기점을 정리한 가이드입니다.",
+        "inLanguage": "ko",
+        "datePublished": "2026-12-20",
+        "dateModified": "2026-12-20",
+        "mainEntity": { "@id": "#article" }
+      },
+      {
+        "@type": "Article",
+        "@id": "#article",
+        "headline": "2027년 대비 운전병보험할인 완벽 가이드: 가입경력 인정·세부 트림·실전 절감 시뮬레이션",
+        "description": "2027년 책임개시 자동차보험 계약 대비 운전병 경력 인정 기준, 특약 조합 할인율, 대물배상 2억 대 10억 비교 및 물적사고 할증기준 200만원 분기점을 분석합니다.",
+        "inLanguage": "ko",
+        "datePublished": "2026-12-20",
+        "dateModified": "2026-12-20",
+        "isPartOf": { "@id": "#webpage" },
+        "about": [
+          { "@type": "Thing", "name": "자동차보험 가입경력 인정제도" },
+          { "@type": "Thing", "name": "군 운전병 복무경력" },
+          { "@type": "Thing", "name": "보험개발원 차량모델등급 제도" },
+          { "@type": "Thing", "name": "자기차량손해 자기부담금" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faq",
+        "isPartOf": { "@id": "#webpage" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "군 운전병 전역 후 몇 년이 지났는데 지금이라도 자동차보험료 소급 환급을 받을 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "자동차보험 가입 당시 운전병 경력 등록을 누락했더라도 보험기간 중이나 계약 종료 후 증빙 서류를 제출하면 과오납 보험료를 소급 환급받을 수 있습니다. 다만 상법 제662조에 따라 보험료 반환청구권의 소멸시효는 3년이므로 최초 가입 또는 과납 발생일로부터 3년 이내에 신청해야 환급 권리가 유지됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "군 복무 기간이 18개월인데 가입경력 2년 구간으로 인정받을 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "육군 등 복무 기간이 18개월이라도 기초군사훈련 등 교육훈련기간은 운전경력 산정에서 제외되므로 단독으로는 1년 이상~2년 미만 구간에 해당합니다. 2년 또는 3년 구간 혜택을 받으려면 1년 미만 경력 합산 규칙을 활용해 부모님 차량 종피보험자 경력이나 장기렌터카 임차 경력 등 중복되지 않는 기간을 합산해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "운전병 경력이 있는데 첫차를 부모님과 99대 1 공동명의로 등록하면 보험료가 더 싸지나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "차량 등록원부상 99대 1 지분율 자체가 보험료를 낮추는 기준은 아니며, 보험증권상 기명피보험자(주 운전자)를 누구로 지정하느냐에 따라 요율이 달라집니다. 운전병 경력을 가진 자녀가 본인 명의로 보험에 가입하면 가입경력요율이 즉시 낮아지며, 부모님을 기명피보험자로 두고 자녀를 가입경력 인정대상자로 등록하면 최대 3년까지 경력을 추가 누적할 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "운전병 자동 조회 대상인데 전산에 안 뜨면 어떤 서류를 어디서 발급받아야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2014년 이후 육·해·공·해병대 운전병 전역자는 병무청·보험개발원 전산 공유체계를 통해 개인정보 동의만으로 자동 조회되지만, 전산 누락자나 2014년 이전 전역자·운전부수임무 사회복무요원은 별도 서류 제출이 필요합니다. 정부24 또는 병무청·행정복지센터에서 입대일·전역일·운전 주특기 및 실제 운전경력기간이 표기된 병적증명서(또는 군 운전경력증명서)를 발급받아 보험사에 제출하면 됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "운전병 경력과 마일리지·안전운전 점수 특약은 중복으로 할인받을 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "군 운전병 경력 인정은 기본 산정 요소인 가입경력요율을 낮추는 제도이고, 마일리지·UBI 안전운전·첨단안전장치·블랙박스 특약은 산출된 요율에 추가 적용되는 특별약관으로 서로 중복 적용됩니다. 다만 일부 내비게이션 기반 안전운전 특약 간에는 중복이 제한되거나 특약별 할인 대상 담보(예: 긴급출동 특약 제외)가 다르므로 가입 화면에서 최종 합산 요율을 확인해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "자차 수리비가 100만원 이하인데 자기부담금을 내고 보험 처리하는 게 유리할까요, 자비 수리가 유리할까요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "자차 자기부담금은 손해액의 20%(최저 20만원~최고 50만원)가 적용되므로 수리비가 50만~100만원 이하 소액일 때는 자기부담금을 공제한 실제 보험금 실익이 작고 향후 3년간 무사고 할인 정지 및 사고건수 요율 할증이 발생할 수 있습니다. 따라서 본인 과실 단독 사고에서 수리비가 50만~80만원 내외라면 3년 누적 보험료 인상분과 자기부담금을 합산해 자비 수리 손익분기점을 비교하는 것이 유리합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "첫차 가입 시 대물배상 한도를 2억원 대신 10억원으로 올리면 보험료 부담이 크게 늘어나나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "보험개발원 참조순보험요율 구조상 대물배상 한도를 2억원에서 10억원으로 5배 높이더라도 고액 손해 발생 빈도가 낮아 전체 자동차보험료 증가폭은 연간 수천 원~1~2% 내외 수준에 그칩니다. 반면 고가 수입차나 다중 추돌 시 수리비·대차료·시세하락손해가 2억원을 초과하면 초과분 전액을 본인이 배상해야 하므로 가성비 측면에서 10억원 설정이 유리합니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <span class="badge">2027년 책임개시 계약 대비 · 실무 기준 가이드</span>
+      <h1>운전병보험할인 완벽 정리: 가입경력 인정, 세부 트림·공동명의 기준 및 실전 시뮬레이션</h1>
+      <div class="meta-row">
+        최종 확인·갱신 기준일: <time datetime="2026-12-20" data-auto-date="latest">2026년 12월 20일</time> · 적용 기준: 2026년 11월 금융감독원 청년층 가입절차 개편 및 2027년 1월 1일 책임개시 등급 요율 체계 반영
+      </div>
+      <div class="summary-box">
+        <strong>핵심 결론 (BLUF):</strong> 군 운전병 복무 경력은 「자동차보험 가입경력 인정제도」를 통해 최대 3년까지 인정되어 최초 가입자 기준(100.0%) 대비 가입경력요율을 최대 <strong>71.1%(28.9% 인하)</strong>까지 낮출 수 있습니다. 단, 군 복무 기간 중 <strong>교육훈련기간은 제외</strong>되므로 18개월 복무 시 단독으로는 1년 구간(79.7%)에 머물며, 부모님 차량 종피보험자 경력이나 장기렌터카 이용 기간을 합산해 2~3년 구간에 도달하고 세부 트림별 첨단안전장치·UBI 특약을 결합할 때 실질 절감 효과가 극대화됩니다.
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="문서 목차">
+      <h2>문서 목차</h2>
+      <ol>
+        <li><a href="#sec-structure">보험료 산정 구조와 운전병 할인 원리</a></li>
+        <li><a href="#sec-military">군 운전병 경력 인정 세부 조건과 예외 기준</a></li>
+        <li><a href="#sec-trim">세부 트림·차량모델등급 및 주요 할인 특약 비교</a></li>
+        <li><a href="#sec-dispute">실무 분쟁·분기점: 공동명의, 자기부담금, 수입차 대차</a></li>
+        <li><a href="#sec-simulations">실전 조건 변경 전·후 시뮬레이션 3건</a></li>
+        <li><a href="#sec-faq">자주 묻는 질문 (FAQ)</a></li>
+      </ol>
     </nav>
+
     <main>
-      <h1>Home page</h1>
+      <article>
+        <section id="sec-structure">
+          <h2>1. 자동차보험료 산정 구조와 운전병보험할인 원리</h2>
+          <p class="direct-answer">
+            자동차보험료는 차량 기준 기본보험료에 <strong>가입경력요율(운전경력)</strong>, <strong>우량할인·불량할증등급(사고경력)</strong>, 운전자 범위·연령 특약, 특별할인요율을 순차적으로 곱해 산출하며, 군 운전병 경력은 이 중 초보 할증 성격의 가입경력요율을 즉시 인하하는 역할을 합니다.
+          </p>
+          <p>
+            사회초년생이 본인 명의로 처음 자동차보험에 가입할 때 보험료가 높은 핵심 이유는 두 가지입니다. 첫째, 과거 사고 이력이 없어 기본등급인 11Z부터 시작하기 때문이며, 둘째, 보험가입경력이 1년 미만으로 분류되어 최고 수준의 가입경력요율이 부과되기 때문입니다. 금융감독원과 보험개발원 참조순보험요율 기준으로 가입경력 1년 미만을 100.0%로 두었을 때 3년 이상 경력자는 71.1% 수준을 적용받습니다.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>구분 항목</th>
+                  <th>평가 대상 및 기준</th>
+                  <th>등급·구간 체계</th>
+                  <th>운전병 경력 반영 여부</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>보험가입경력요율</strong><br>(운전경력 평가)</td>
+                  <td>과거 본인 명의 가입기간 및 인정 운전경력(최대 3년)</td>
+                  <td>1년 미만(100.0%) → 1년 이상(79.7%) → 2년 이상(72.7%) → 3년 이상(71.1%)</td>
+                  <td><strong>직접 반영 (최대 3년 합산)</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>우량할인·불량할증등급</strong><br>(사고경력 평가)</td>
+                  <td>직전 3년간 사고 내용 점수 및 무사고 유지 기간</td>
+                  <td>1Z~29P 총 29개 등급(높을수록 우량, 최초 가입 시 11Z 부여, 2027.1.1. 공시율 반영)</td>
+                  <td>군 운전경력 자체는 등급 미상향<br>(단, 종피보험자 3년 무사고는 연계 가능)</td>
+                </tr>
+                <tr>
+                  <td><strong>운전자 범위·연령 한정</strong></td>
+                  <td>실제 운전자의 가족 관계 및 최저 연령</td>
+                  <td>본인 1인, 부부, 가족 한정 / 만 21세·24세·26세·30세 이상 등</td>
+                  <td>가입 시 별도 선택(연령·범위 좁힐수록 인하)</td>
+                </tr>
+                <tr>
+                  <td><strong>차량모델등급 및 가액</strong></td>
+                  <td>차종·세부 트림별 손상성·수리성 및 분기별 차량기준가액</td>
+                  <td>1등급(최고위험)~26등급(최저위험), 자기차량손해 담보 적용</td>
+                  <td>차량 선택 및 트림에 따라 변동</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="notice-box">
+            <strong>2027년 1월 1일 책임개시 계약 유의사항:</strong> 손해보험사들은 매년 손해율 통계를 반영해 할인·할증등급별 적용률(예: 11Z~29P 구간의 개인용 적용률)을 조정 공시합니다. 아울러 2026년 11월 금융감독원의 청년층(만 19~34세) 가입 절차 개선 조치에 따라 온라인 다이렉트 가입 화면에서 경력인정 팝업 및 청년 전용 특약 안내가 의무적으로 노출되므로 해당 단계를 건너뛰지 말고 확인해야 합니다.
+          </p>
+        </section>
+
+        <section id="sec-military">
+          <h2>2. 군 운전병 경력 인정 세부 조건과 실무 예외 기준</h2>
+          <p class="direct-answer">
+            육군·해군·공군·해병대에서 운전 주특기로 복무한 전역자는 2014년 이후 전역자 기준 전산 자동 조회로 경력을 인정받으며, 실제 복무기간 중 교육훈련기간을 제외한 순수 운전경력만 1일 단위로 합산됩니다.
+          </p>
+
+          <h3>교육훈련기간 제외 및 1년 미만 경력 합산 규칙은 어떻게 적용되나요?</h3>
+          <p class="direct-answer">
+            군 운전병 경력은 입대일부터 전역일까지 전 기간이 아니라 훈련소 및 후반기 운전교육 등 교육훈련기간을 공제한 기간만 인정되므로, 18개월 복무 전역자는 단독 경력이 약 16개월(1년 이상~2년 미만 구간)로 산정됩니다.
+          </p>
+          <ul>
+            <li><strong>1년 미만 경력 합산 가능:</strong> 보험가입경력은 최소 1년 단위로 요율 구간이 바뀌지만, 1년 미만의 복수 경력을 합산해 1년·2년·3년을 채우는 것은 허용됩니다.</li>
+            <li><strong>중복 기간 배제 원칙:</strong> 군 운전병 복무 기간과 부모님 차량 종피보험자 등록 기간, 장기렌터카 임차 기간이 시간적으로 겹치면 1개의 경력만 인정됩니다.</li>
+            <li><strong>인정 가능 5대 경력 유형:</strong> ① 군 운전병 복무, ② 관공서·법인체 운전직 근무, ③ 해외 자동차보험 가입, ④ 택시·버스·화물차 공제조합 가입, ⑤ 가족 등의 자동차보험 종피보험자(가입경력 인정대상자) 등록, ⑥ 2024년 6월 신설된 본인 명의·임차인 장기렌터카(1년 이상 등 요건 충족) 운전 기간.</li>
+          </ul>
+
+          <h3>전산 자동 조회 대상과 병적증명서 직접 제출 대상은 어떻게 구분되나요?</h3>
+          <p class="direct-answer">
+            2014년 이후 운전병 전역자는 보험 가입 시 병무청·보험개발원 자료 공유체계 동의만으로 서류 없이 반영되지만, 2014년 이전 전역자·전산 누락자·운전부수임무 사회복무요원은 병적증명서를 직접 발급받아 제출해야 합니다.
+          </p>
+          <dl>
+            <dt>전산 자동 조회 대상 (서류 불필요)</dt>
+            <dd>2014년 이후 육군·해군·공군·해병대에서 공식 운전병 주특기로 복무 후 전역한 자는 청약 단계의 개인정보 제3자 제공 동의 체크만으로 조회됩니다.</dd>
+            <dt>서류 발급·제출 필수 대상</dt>
+            <dd>2014년 이전 전역자, 전산 연계에서 주특기 코드가 누락된 경우, 전투병과 등에서 비공식 파견 운전을 했거나 운전부수임무를 수행한 사회복무요원은 정부24 또는 병무청에서 '운전 주특기 및 운전경력기간, 입대일·전역일'이 명시된 병적증명서(군 운전경력증명서)를 발급해 보험사 고객센터로 접수해야 합니다.</dd>
+            <dt>가입 후 누락 시 소급 환급 및 소멸시효</dt>
+            <dd>이미 보험에 가입해 납부를 완료했거나 계약이 종료된 뒤에도 증빙 서류를 제출하면 과오납 보험료를 환급받을 수 있습니다. 단, <strong>상법 제662조</strong>에 따라 보험료 반환청구권의 소멸시효는 <strong>3년</strong>이므로 최초 과납 시점으로부터 3년 경과 전 반드시 청구해야 합니다.</dd>
+          </dl>
+        </section>
+
+        <section id="sec-trim">
+          <h2>3. 세부 트림·차량모델등급과 주요 할인 특약 조합 기준</h2>
+          <p class="direct-answer">
+            동일한 차종이라도 세부 트림에 따라 차량가액과 첨단안전장치 탑재 여부가 달라져 기본 자차보험료와 특약 할인 폭이 동시에 변동하므로, 트림 선택 시 차량모델등급과 안전장치 특약 적용 여부를 함께 따져야 합니다.
+          </p>
+
+          <h3>세부 트림 선택이 자동차보험료에 미치는 3가지 영향</h3>
+          <p class="direct-answer">
+            상위 트림은 차량가액 상승으로 자기차량손해 기본보험료가 높아지는 반면, 긴급제동장치(AEB)·차선이탈경고장치(LDWS) 등 첨단안전장치가 기본 적용되어 특약 할인으로 일부 상쇄하는 구조를 가집니다.
+          </p>
+          <ul>
+            <li><strong>보험개발원 차량모델등급(1~26등급):</strong> 저속 충돌시험(RCAR 기준) 손상성과 부품 수리성을 평가해 1등급(최고 위험)부터 26등급(최저 위험)으로 차등화합니다. 1~5등급 구간은 등급당 약 10%, 6~26등급 구간은 등급당 약 5% 수준으로 자차보험료가 달라집니다. <em>[직접 확인 필요: 보험개발원 차량모델등급 조회]</em></li>
+            <li><strong>트림별 부품·옵션 가액 차이:</strong> 프로젝션/매트릭스 LED 헤드램프, 범퍼 일체형 ADAS 레이더·초음파 센서, 대구경 알로이 휠, 하이브리드·전기차 고전압 배터리 패키지가 포함된 상위 트림은 분기별 차량기준가액표상 가액이 높아 자차 모수가 커집니다.</li>
+            <li><strong>첨단안전장치 할인 역전 효과:</strong> 기본 트림에서 옵션으로 빠진 전방충돌방지보조(FCA)나 차선이탈경고장치가 상위 트림에 기본 탑재된 경우, 첨단안전장치 할인 특약을 통해 기본 담보까지 폭넓게 할인을 받을 수 있습니다.</li>
+          </ul>
+
+          <h3>2026~2027년 주요 할인 특약 요건 및 통상 할인율 범위표</h3>
+          <p class="direct-answer">
+            주요 손해보험사의 개인용 다이렉트 특약은 마일리지·안전운전 점수(UBI)·첨단안전장치·블랙박스·자녀할인 등을 결합할 수 있으며, 가입 조건 충족 시 중복 적용되어 체감 보험료를 크게 낮춥니다.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>할인 특약명</th>
+                  <th>적용 요건 및 증빙 방식</th>
+                  <th>통상 할인율 범위 (보험사별 상이)</th>
+                  <th>실무 주의사항 및 중도 변경 효력</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>마일리지(주행거리)</strong></td>
+                  <td>연간 일정 주행거리 이하 주행 후 만기 시 계기판 사진 제출(2022.4.부터 원칙적 자동 가입)</td>
+                  <td>약 8% ~ 47% (연 1,000~3,000km 이하 초저주행 구간 최대)</td>
+                  <td>자동 가입되더라도 만기 정산 기한 내 사진 미제출 시 환급 불가</td>
+                </tr>
+                <tr>
+                  <td><strong>안전운전 점수(UBI)</strong></td>
+                  <td>티맵·카카오내비·네이버지도(최근 6개월 500km 이상·71~81점 이상) 또는 제조사 커넥티드카(70점 이상)</td>
+                  <td>약 5% ~ 25.4% 범위 (연동 앱·점수 구간·보험사별 상이)</td>
+                  <td>내비게이션 앱별 특약 간 상호 중복 불가, 중도 가입 시 잔여기간 일할 적용 또는 기준 충족 시점 반영</td>
+                </tr>
+                <tr>
+                  <td><strong>첨단안전장치 할인</strong></td>
+                  <td>전방충돌경고·긴급제동(AEB)·차선이탈경고장치(LDWS) 출고 장착 확인</td>
+                  <td>약 1.4% ~ 13% 범위 (장치 단독 vs 복수 조합 기준)</td>
+                  <td>출고 후 사제 장착은 원칙적으로 불인정, 출고 옵션 증빙·전산 조회 활용</td>
+                </tr>
+                <tr>
+                  <td><strong>블랙박스 장착</strong></td>
+                  <td>차량 내 상시 작동 블랙박스 장착 사진 및 모델 확인 제출</td>
+                  <td>약 1% ~ 8% 범위 (차령·GPS 기준 상이)</td>
+                  <td>특약 가입 후 고장 방치 시 약관상 고지·유지 의무 위반 소지</td>
+                </tr>
+                <tr>
+                  <td><strong>자녀 할인</strong></td>
+                  <td>태아 또는 만 6~11세 이하 자녀 증빙(가족관계증명서·임신확인서)</td>
+                  <td>약 1.6% ~ 20.1% 범위 (태아·다자녀 우대)</td>
+                  <td>가입자 본인 또는 배우자 기준, 보험기간 중 출산 시 중도 가입 신청일부터 잔여기간 적용</td>
+                </tr>
+                <tr>
+                  <td><strong>차량 5부제 특약</strong><br>(2026년 4월 신설)</td>
+                  <td>평일 중 지정 1일 운행 제한 약정 준수</td>
+                  <td>연 보험료 약 2% 수준</td>
+                  <td>마일리지 특약 등과 병행 가능 여부 보험사 약관 확인 필요</td>
+                </tr>
+                <tr>
+                  <td><strong>대중교통·걸음수 할인</strong></td>
+                  <td>직전 2개월 대중교통 이용건수(예: 50건 이상) 또는 앱 걸음 수 달성</td>
+                  <td>약 4% ~ 8% 내외 (제휴 보험사별 상이)</td>
+                  <td>만 19~34세 청년층 및 출퇴근 직장인에게 유리한 생활습관 연계 특약</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec-dispute">
+          <h2>4. 실무 분쟁·예외 기준: 공동명의, 자기부담금, 수입차 대차</h2>
+          <p class="direct-answer">
+            실무에서 가장 빈번하게 손해를 보는 영역은 공동명의 지분율 오해, 자차 자기부담금 20%와 할증기준금액 200만원의 합산 판정, 그리고 고가 수입차 사고 시 동급 최저요금 대차료와 시세하락손해입니다.
+          </p>
+
+          <h3>99:1 공동명의 시 경력 인정과 기명피보험자 선택 기준</h3>
+          <p class="direct-answer">
+            자동차등록원부상의 99:1 공동명의 지분 비율은 보험료 산정과 무관하며, 보험증권상 기명피보험자(주 운전자)가 누구인지와 자녀를 '가입경력 인정대상자(종피보험자)'로 별도 등록했는지가 할인 여부를 결정합니다.
+          </p>
+          <ul>
+            <li><strong>단독명의 vs 99:1 공동명의 실익:</strong> 군 운전병 경력(예: 1년 6개월)에 부모 차량 종피보험자 경력 등을 더해 이미 2~3년 경력을 확보했다면, 본인 단독명의(본인 1인 한정)로 가입해 빠르게 개인 우량등급(12Z 이상)을 쌓는 편이 장기적으로 유리할 수 있습니다.</li>
+            <li><strong>부모 기명피보험자 선택 시 필수 조치:</strong> 초기 보험료 부담 때문에 부모님(99% 또는 1% 지분)을 기명피보험자로 두고 가족한정으로 가입한다면, 반드시 계약 시 자녀를 <strong>가입경력 인정대상자(기명피보험자 외 최대 2인 등록 가능)</strong>로 지정해야 최대 3년의 가입경력이 인정됩니다.</li>
+            <li><strong>종피보험자 무사고 경력 인정 예외:</strong> 가족한정 내 종피보험자로 3년간 등록되었더라도, 그 3년 이내에 <strong>해당 계약에 등록된 전체 피보험자 중 단 1명이라도 사고를 냈다면 무사고 경력(등급 승급)은 인정되지 않으며</strong> 가입경력(연수)만 인정됩니다.</li>
+          </ul>
+
+          <h3>자차 자기부담금(20%, 20만~50만원)과 물적사고 할증기준(200만원) 구조</h3>
+          <p class="direct-answer">
+            자기차량손해 자기부담금은 수리비의 20%를 원칙으로 하되 물적사고 할증기준금액 200만원 기준 최저 20만원~최고 50만원 한도가 걸리며, 할증 여부는 '대물 지급금 + 자차 지급금(수리비에서 자기부담금 공제 후 금액)' 합산액이 200만원을 넘는가로 판정합니다.
+          </p>
+          <ul>
+            <li><strong>최저·최대 한도 연동 구조:</strong> 표준약관상 정률 20% 선택 시 최소 자기부담금은 보통 물적사고 할증기준금액의 10%(200만원 기준 20만원, 100만원 기준 10만원)로 연동되며 최대 한도는 통상 50만원입니다. 전손(전부손해) 시에는 자기부담금을 공제하지 않습니다.</li>
+            <li><strong>0.5점 vs 1점 사고내용점수 분기:</strong> 합산 지급보험금이 200만원 이하이면 0.5점이 부과되어 당장 1등급 하락은 피하지만, 직전 3년 내 0.5점 사고가 2건 누적되면 1점이 되어 등급이 내려가고 사고건수별 특성요율로 보험료가 인상됩니다.</li>
+            <li><strong>과실 50% 미만 무과실·피해 사고 예외:</strong> 상대방과 쌍방과실이 발생했을 때 본인의 과실비율이 50% 미만인 사고 중 점수가 가장 높은 1건은 할인할증등급 평가 점수 합산에서 제외되는 완화 규정이 적용됩니다.</li>
+          </ul>
+
+          <h3>수입차·고가차량 추돌 시 대차료 및 시세하락손해 한도</h3>
+          <p class="direct-answer">
+            금융감독원 자동차보험 표준약관상 대물배상에는 상대방 차량 수리비 외에 동급 차량 최저요금 기준 대차료(최장 25일, 정비작업 160시간 초과 시 30일)와 출고 5년 이하 차량의 시세하락손해까지 포함되며 이 모든 금액이 1사고당 대물 한도 내에서 합산됩니다.
+          </p>
+          <p>
+            만약 상대방 수입차가 렌트를 이용하지 않으면 동급 최저요금 대차료의 35%를 교통비로 지급하며, 출고 후 5년 이하 차량의 수리비가 사고 직전 차량가액의 20%를 초과하면 수리비의 10~20%를 시세하락손해로 추가 배상해야 합니다. 또한 수리비와 열처리 도장료 합계가 사고 직전 가액의 120%를 초과하는 전손 수준의 사고에서는 가액 상당액을 교환가액으로 배상하게 됩니다.
+          </p>
+        </section>
+
+        <section id="sec-simulations">
+          <h2>5. 실전 조건 변경 전·후 시뮬레이션 3건</h2>
+          <p class="direct-answer">
+            가상 단가의 임의 추측을 배제하기 위해 아래 시뮬레이션은 보험개발원 참조순보험요율 공식 지수(1년 미만 100.0%) 및 금융감독원 표준약관 산식을 기반으로 조건 변경 전·후의 요율 변동과 손익분기점을 비교합니다.
+          </p>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 1. 첫차 기준: 운전병 경력 미등록 vs 단독 인정 vs 종피보험자 경력 합산</h3>
+            <p><strong>① 전제 조건:</strong> 만 27세 사회초년생, 생애 첫 본인 명의 준중형 승용차(가솔린 기본 트림), 본인 1인 한정·만 26세 이상 연령 한정, 최초 가입 등급 11Z 적용. (기준 보험료 = 경력 미인정 상태 100.0% 지수)</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>비교 시나리오</th>
+                    <th>인정 운전경력 세부 내역</th>
+                    <th>적용 가입경력요율 구간</th>
+                    <th>기준 대비 요율 지수 및 절감 효과</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>변경 전</strong><br>(경력 미신청)</td>
+                    <td>본인 명의 가입이력 없음 (운전병 경력 미등록)</td>
+                    <td>1년 미만 구간</td>
+                    <td><strong>100.0%</strong> (절감 0%)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>변경 후 A</strong><br>(운전병 단독 인정)</td>
+                    <td>육군 운전병 18개월 복무 중 교육훈련기간 제외 → 약 1년 4~5개월 인정</td>
+                    <td>1년 이상 ~ 2년 미만 구간</td>
+                    <td><strong>79.7%</strong> (기준 대비 <strong>20.3% 인하</strong>)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>변경 후 B</strong><br>(운전병 + 부모차 합산)</td>
+                    <td>운전병 1년 5개월 + 부모 차량 종피보험자 1년 7개월(비중복) = 총 3년 인정 (사고 이력 존재 가정)</td>
+                    <td>3년 이상 구간</td>
+                    <td><strong>71.1%</strong> (기준 대비 <strong>28.9% 인하</strong>)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>변경 후 C</strong><br>(3년 무사고 연계)</td>
+                    <td>부모 차량 종피보험자 3년 + 계약 내 전체 피보험자 최근 3년 무사고 충족 시</td>
+                    <td>3년 이상 + 무사고 등급 우대</td>
+                    <td>금융감독원 공식 예시(28세·준중형 기준) 약 <strong>46.1% 수준 절감</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>③ 결과 해석:</strong> 운전병 복무만으로는 1년 구간(20.3% 인하)에 그치므로, 입대 전이나 전역 후 부모님 보험에 종피보험자로 등록했던 기간(중복 제외)을 합산해 3년 구간(28.9% 인하)에 진입하거나 3년 무사고 등급 우대까지 확보하는 것이 첫차 보험료 방어의 핵심입니다. <em>[직접 확인 필요: 본인 차량 기준 손해보험협회 보험다모아 확정 원 단위 견적 조회]</em></p>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 2. 대물배상 2억원 vs 10억원 설정 시 비용 구조 및 배상 한도 차이</h3>
+            <p><strong>① 전제 조건:</strong> 운전병 1년 이상 경력이 인정된 만 26세 운전자, 본인 1인 한정, 대인배상Ⅱ 무한 가입 상태에서 대물배상 한도만 2억원과 10억원으로 비교. (사고 가정: 과실 100%로 고가 수입차 후미 추돌 후 연쇄 추돌 및 도로시설물 파손, 총 손해배상액 2억 8,000만원 발생)</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>비교 항목</th>
+                    <th>대물배상 2억원 설정</th>
+                    <th>대물배상 10억원 설정</th>
+                    <th>실무 차이 분석</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>추가 보험료 부담 구조</strong></td>
+                    <td>기본 선택 한도 기준</td>
+                    <td>전체 보험료 대비 약 1~2% 내외(연간 수천 원 수준) 증액 <em>[직접 확인 필요: 보험사별 다이렉트 산출 화면]</em></td>
+                    <td>한도는 5배 상향되나 초고액 사고 빈도가 낮아 보험료 차등폭은 매우 작음</td>
+                  </tr>
+                  <tr>
+                    <td><strong>총 손해배상액 구성 (가정)</strong></td>
+                    <td colspan="2">고가 수입차 수리비 1억 5,000만원 + 동급 최저요금 대차료(25일) 및 시세하락손해 4,000만원 + 2차 추돌 차량·가드레일 9,000만원 = <strong>총 2억 8,000만원</strong></td>
+                    <td>대물 한도는 상대 차량 1대당이 아니라 <strong>1사고당 합산 한도</strong>로 적용</td>
+                  </tr>
+                  <tr>
+                    <td><strong>보험사 보상 금액</strong></td>
+                    <td>최대 2억원 한도 보상</td>
+                    <td><strong>2억 8,000만원 전액 보상</strong></td>
+                    <td>한도 초과 시 8,000만원 차이 발생</td>
+                  </tr>
+                  <tr>
+                    <td><strong>운전자 본인 민사 배상액</strong></td>
+                    <td><strong>8,000만원 직접 배상</strong></td>
+                    <td><strong>0원 (본인 추가 부담 없음)</strong></td>
+                    <td>의무 한도(2,000만원) 초과 손해는 한도 외 본인 책임</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>③ 결과 해석:</strong> 대물배상 한도를 2억원에서 10억원으로 올려도 전체 보험료에서 차지하는 추가 비용은 극히 미미한 반면, 고가 수입차·전기차·다중 추돌 시 대차료와 시세하락손해가 합산되어 2억원을 넘기는 위험을 완전히 차단할 수 있습니다.</p>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 3. 세부 트림·특약 적용 비교 및 자차 자기부담금(20%·20~50만원) 할증 분기점</h3>
+            <p><strong>① 전제 조건:</strong> 연간 주행거리 5,000km 이하·내비게이션 안전운전점수 82점 충족 운전자 기준(Part A: 기본 트림 vs 첨단안전장치 탑재 상위 트림 특약 적용 비교 / Part B: 물적사고 할증기준금액 200만원, 자차 자기부담금 20%·최저 20만원~최고 50만원 가입자의 단독 사고 수리비별 분기 비교).</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>구분 (Part A: 트림·특약)</th>
+                    <th>기본 트림 (특약 미적용)</th>
+                    <th>기본 트림 (특약 적용)</th>
+                    <th>상위 트림 (ADAS 탑재 + 특약)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>차량가액·자차 모수</strong></td>
+                    <td>기준 가액 (100.0%)</td>
+                    <td>기준 가액 (100.0%)</td>
+                    <td>옵션·LED·센서 포함 가액 상승 <em>[직접 확인 필요: 분기별 차량기준가액표]</em></td>
+                  </tr>
+                  <tr>
+                    <td><strong>적용 가능 특약 조합</strong></td>
+                    <td>없음</td>
+                    <td>마일리지(20~30%대 환급) + UBI 안전운전(10~20%대) + 블랙박스(2~7%)</td>
+                    <td>기본 트림 특약 + <strong>첨단안전장치 할인(약 3~13%) 추가 결합</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>요율 체감 결과</strong></td>
+                    <td>특약 할인 0%</td>
+                    <td>담보별 누적 할인으로 <strong>체감 약 30~40%대 절감</strong></td>
+                    <td>추가 특약 할인이 자차 가액 상승분을 상당 부분 상쇄하나 순보험료 유불리는 모델등급 확인 필수</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Part B: 단독 자차 수리비</th>
+                    <th>정률 20% 계산액</th>
+                    <th>실제 본인 자기부담금 (최저 20~최고 50만원)</th>
+                    <th>보험사 지급보험금 (수리비 - 부담금)</th>
+                    <th>물적할증기준(200만원) 판정 및 실무 선택</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>50만원</strong></td>
+                    <td>10만원</td>
+                    <td><strong>20만원</strong> (최저 한도 적용)</td>
+                    <td>30만원</td>
+                    <td>200만원 이하(0.5점) · 실익 30만원 대비 3년간 무사고 할인 정지 손실이 커 <strong>자비 수리 유리</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>150만원</strong></td>
+                    <td>30만원</td>
+                    <td><strong>30만원</strong></td>
+                    <td>120만원</td>
+                    <td>200만원 이하(0.5점) · 1등급 하락은 없으나 향후 3년 내 추가 0.5점 사고 시 할증 유의</td>
+                  </tr>
+                  <tr>
+                    <td><strong>250만원</strong> (핵심 경계선)</td>
+                    <td>50만원</td>
+                    <td><strong>50만원</strong> (최고 한도 도달)</td>
+                    <td><strong>200만원</strong></td>
+                    <td>지급보험금 정확히 200만원(초과 아님 → <strong>0.5점 유지 경계선</strong>) · 대물 없으면 1점 할증 회피</td>
+                  </tr>
+                  <tr>
+                    <td><strong>350만원</strong></td>
+                    <td>70만원</td>
+                    <td><strong>50만원</strong> (최고 한도 적용)</td>
+                    <td>300만원</td>
+                    <td>200만원 초과(<strong>1점 할증</strong> + 3년 할인 정지) · 본인 부담 50만원 고정으로 <strong>보험 처리 절대 유리</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>③ 결과 해석:</strong> 단독 자차 사고에서 수리비 총액이 250만원일 때 자기부담금 50만원을 제외한 실제 지급보험금은 정확히 200만원이 되어 물적사고 할증기준(200만원 초과 시 1점)을 넘기지 않는 정확한 분기점이 됩니다. 단, 대물 배상이 함께 발생한 사고라면 대물 지급금과 자차 지급금을 합산해 200만원 초과 여부를 판정한다는 점에 유의해야 합니다.</p>
+          </div>
+        </section>
+
+        <section id="sec-faq">
+          <h2>6. 운전병보험할인 자주 묻는 질문 (FAQ)</h2>
+
+          <div class="faq-item">
+            <h3>군 운전병 전역 후 몇 년이 지났는데 지금이라도 자동차보험료 소급 환급을 받을 수 있나요?</h3>
+            <p class="direct-answer">
+              자동차보험 가입 당시 운전병 경력 등록을 누락했더라도 보험기간 중이나 계약 종료 후 증빙 서류를 제출하면 과오납 보험료를 소급 환급받을 수 있습니다. 다만 상법 제662조에 따라 보험료 반환청구권의 소멸시효는 3년이므로 최초 가입 또는 과납 발생일로부터 3년 이내에 신청해야 환급 권리가 유지됩니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>군 복무 기간이 18개월인데 가입경력 2년 구간으로 인정받을 수 있나요?</h3>
+            <p class="direct-answer">
+              육군 등 복무 기간이 18개월이라도 기초군사훈련 등 교육훈련기간은 운전경력 산정에서 제외되므로 단독으로는 1년 이상~2년 미만 구간에 해당합니다. 2년 또는 3년 구간 혜택을 받으려면 1년 미만 경력 합산 규칙을 활용해 부모님 차량 종피보험자 경력이나 장기렌터카 임차 경력 등 중복되지 않는 기간을 합산해야 합니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>운전병 경력이 있는데 첫차를 부모님과 99대 1 공동명의로 등록하면 보험료가 더 싸지나요?</h3>
+            <p class="direct-answer">
+              차량 등록원부상 99대 1 지분율 자체가 보험료를 낮추는 기준은 아니며, 보험증권상 기명피보험자(주 운전자)를 누구로 지정하느냐에 따라 요율이 달라집니다. 운전병 경력을 가진 자녀가 본인 명의로 보험에 가입하면 가입경력요율이 즉시 낮아지며, 부모님을 기명피보험자로 두고 자녀를 가입경력 인정대상자로 등록하면 최대 3년까지 경력을 추가 누적할 수 있습니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>운전병 자동 조회 대상인데 전산에 안 뜨면 어떤 서류를 어디서 발급받아야 하나요?</h3>
+            <p class="direct-answer">
+              2014년 이후 육·해·공·해병대 운전병 전역자는 병무청·보험개발원 전산 공유체계를 통해 개인정보 동의만으로 자동 조회되지만, 전산 누락자나 2014년 이전 전역자·운전부수임무 사회복무요원은 별도 서류 제출이 필요합니다. 정부24 또는 병무청·행정복지센터에서 입대일·전역일·운전 주특기 및 실제 운전경력기간이 표기된 병적증명서(또는 군 운전경력증명서)를 발급받아 보험사에 제출하면 됩니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>운전병 경력과 마일리지·안전운전 점수 특약은 중복으로 할인받을 수 있나요?</h3>
+            <p class="direct-answer">
+              군 운전병 경력 인정은 기본 산정 요소인 가입경력요율을 낮추는 제도이고, 마일리지·UBI 안전운전·첨단안전장치·블랙박스 특약은 산출된 요율에 추가 적용되는 특별약관으로 서로 중복 적용됩니다. 다만 일부 내비게이션 기반 안전운전 특약 간에는 중복이 제한되거나 특약별 할인 대상 담보(예: 긴급출동 특약 제외)가 다르므로 가입 화면에서 최종 합산 요율을 확인해야 합니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>자차 수리비가 100만원 이하인데 자기부담금을 내고 보험 처리하는 게 유리할까요, 자비 수리가 유리할까요?</h3>
+            <p class="direct-answer">
+              자차 자기부담금은 손해액의 20%(최저 20만원~최고 50만원)가 적용되므로 수리비가 50만~100만원 이하 소액일 때는 자기부담금을 공제한 실제 보험금 실익이 작고 향후 3년간 무사고 할인 정지 및 사고건수 요율 할증이 발생할 수 있습니다. 따라서 본인 과실 단독 사고에서 수리비가 50만~80만원 내외라면 3년 누적 보험료 인상분과 자기부담금을 합산해 자비 수리 손익분기점을 비교하는 것이 유리합니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>첫차 가입 시 대물배상 한도를 2억원 대신 10억원으로 올리면 보험료 부담이 크게 늘어나나요?</h3>
+            <p class="direct-answer">
+              보험개발원 참조순보험요율 구조상 대물배상 한도를 2억원에서 10억원으로 5배 높이더라도 고액 손해 발생 빈도가 낮아 전체 자동차보험료 증가폭은 연간 수천 원~1~2% 내외 수준에 그칩니다. 반면 고가 수입차나 다중 추돌 시 수리비·대차료·시세하락손해가 2억원을 초과하면 초과분 전액을 본인이 배상해야 하므로 가성비 측면에서 10억원 설정이 유리합니다.
+            </p>
+          </div>
+        </section>
+      </article>
     </main>
-  </body>
+
+    <footer class="page-footer">
+      <p><strong>공식 제도 및 법령 출처 안내:</strong> 본 문서는 「자동차손해배상 보장법」 및 동법 시행령 제3조, 「상법」 제662조(소멸시효), 금융감독원 「자동차보험 표준약관」 및 청년층 가입절차 개선 보도자료(2026년 11월), 금융위원회 「자동차보험 경력인정기준 개선방안」, 보험개발원 「참조순보험요율서」 및 「차량모델등급 제도」, 병무청 군 운전경력 자료 공유체계 기준을 토대로 작성되었습니다.</p>
+      <p><strong>이용자 고지 및 면책:</strong> 본 페이지는 공공 정보 안내 목적의 독립 정보 문서이며 특정 보험사의 상품 권유나 개별 법률·손해사정 자문을 제공하지 않습니다. 실제 보험료 산출액과 특약 할인율·약관 세부 요건은 손해보험사별 상품공시 및 개인의 연령·차량모델등급·사고이력에 따라 달라지므로, 계약 체결 전 각 손해보험사 공식 다이렉트 청약서와 손해보험협회 공시 자료를 통해 최종 확인하시기 바랍니다.</p>
+    </footer>
+  </div>
+</body>
 </html>
